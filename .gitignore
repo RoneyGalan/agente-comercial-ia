@@ -1,0 +1,4 @@
+.env
+fato_vendas.csv
+__pycache__/
+*.pyc

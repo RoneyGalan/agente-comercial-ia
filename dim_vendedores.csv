@@ -1,0 +1,51 @@
+id_vendedor,nome,regiao,canal_principal,data_admissao
+1,Sra. Bárbara da Cruz,Sul,Loja Física,2020-08-31
+2,Antônio Montenegro,Sudeste,Loja Física,2018-06-15
+3,Mathias Pacheco,Centro-Oeste,Aplicativo,2020-07-24
+4,Dr. Theo Vasconcelos,Norte,E-commerce,2019-10-20
+5,Luiz Otávio Pinto,Nordeste,E-commerce,2018-05-11
+6,Miguel Sampaio,Sul,E-commerce,2020-02-15
+7,Sarah Marques,Sudeste,Loja Física,2020-02-26
+8,Ana Lívia Porto,Centro-Oeste,Loja Física,2018-03-23
+9,Thales Pacheco,Norte,Televendas,2019-08-14
+10,Calebe Cunha,Nordeste,Loja Física,2018-09-19
+11,Laís Cavalcanti,Sul,Loja Física,2019-03-21
+12,Ana Julia Martins,Sudeste,Loja Física,2019-06-19
+13,Alícia Novais,Centro-Oeste,E-commerce,2018-10-03
+14,Laís Moreira,Norte,E-commerce,2020-05-23
+15,Rebeca Castro,Nordeste,Loja Física,2020-06-30
+16,Nicolas Viana,Sul,E-commerce,2019-01-08
+17,Clarice Camargo,Sudeste,Televendas,2019-05-12
+18,Davi Lucca Abreu,Centro-Oeste,E-commerce,2018-06-22
+19,Sr. Dante Mendonça,Norte,Televendas,2018-01-10
+20,Felipe Cardoso,Nordeste,Aplicativo,2018-04-16
+21,Eloah da Cruz,Sul,Loja Física,2020-11-09
+22,Hadassa Viana,Sudeste,E-commerce,2019-06-06
+23,Srta. Ana Cecília Cunha,Centro-Oeste,Televendas,2018-07-09
+24,Thomas Borges,Norte,Aplicativo,2020-10-29
+25,Vitor Gabriel da Rocha,Nordeste,Aplicativo,2019-10-04
+26,Nicolas Correia,Sul,E-commerce,2018-04-28
+27,Sophie da Rosa,Sudeste,E-commerce,2020-08-26
+28,Sr. Enzo Gabriel da Mota,Centro-Oeste,Aplicativo,2018-06-13
+29,Matheus Campos,Norte,Loja Física,2019-01-06
+30,Lívia Caldeira,Nordeste,Loja Física,2018-12-06
+31,Mirella da Luz,Sul,Televendas,2019-10-06
+32,João Vitor Castro,Sudeste,Loja Física,2020-03-04
+33,Nathan Marques,Centro-Oeste,Aplicativo,2018-04-24
+34,Pedro Miguel Barbosa,Norte,Aplicativo,2018-02-04
+35,Aurora Farias,Nordeste,Aplicativo,2020-09-23
+36,Luna Pires,Sul,Loja Física,2019-03-26
+37,Isadora Santos,Sudeste,Televendas,2020-12-27
+38,Davi Miguel Ferreira,Centro-Oeste,Loja Física,2018-07-14
+39,Hellena Viana,Norte,Televendas,2019-11-22
+40,Sofia Teixeira,Nordeste,Loja Física,2019-06-18
+41,Bárbara Monteiro,Sul,Aplicativo,2020-10-05
+42,Henrique Cirino,Sudeste,Aplicativo,2018-01-20
+43,Igor Cavalcanti,Centro-Oeste,E-commerce,2019-07-06
+44,Dr. Bernardo Viana,Norte,Loja Física,2020-03-24
+45,Yago Rodrigues,Nordeste,Loja Física,2019-08-25
+46,Lucas Rodrigues,Sul,E-commerce,2018-05-11
+47,Diogo Câmara,Sudeste,Aplicativo,2018-05-06
+48,Sra. Aurora Guerra,Centro-Oeste,Loja Física,2020-10-04
+49,Sr. Mateus Moura,Norte,E-commerce,2018-10-31
+50,Sofia Lopes,Nordeste,Loja Física,2018-10-20

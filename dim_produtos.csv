@@ -1,0 +1,31 @@
+id_produto,produto,categoria,preco_unitario
+1,Arroz 5kg,Mercearia,28.9
+2,Feijão 1kg,Mercearia,8.5
+3,Macarrão 500g,Mercearia,4.9
+4,Azeite 500ml,Mercearia,32.9
+5,Molho de Tomate,Mercearia,3.5
+6,Refrigerante 2L,Bebidas,9.9
+7,Suco de Laranja 1L,Bebidas,7.9
+8,Água Mineral 500ml,Bebidas,2.5
+9,Cerveja 350ml,Bebidas,4.5
+10,Energético 250ml,Bebidas,8.9
+11,Detergente 500ml,Limpeza,3.9
+12,Amaciante 2L,Limpeza,14.9
+13,Desinfetante 1L,Limpeza,8.9
+14,Esponja de Aço,Limpeza,2.9
+15,Sabão em Pó 1kg,Limpeza,12.9
+16,Shampoo 400ml,Higiene Pessoal,18.9
+17,Condicionador 400ml,Higiene Pessoal,18.9
+18,Sabonete 90g,Higiene Pessoal,3.5
+19,Pasta de Dente 90g,Higiene Pessoal,5.9
+20,Desodorante Roll-on,Higiene Pessoal,12.9
+21,Queijo Mussarela kg,Frios e Laticínios,45.9
+22,Presunto kg,Frios e Laticínios,38.9
+23,Iogurte 170g,Frios e Laticínios,3.9
+24,Manteiga 200g,Frios e Laticínios,12.9
+25,Leite 1L,Frios e Laticínios,5.9
+26,Banana kg,Hortifruti,4.9
+27,Maçã kg,Hortifruti,8.9
+28,Tomate kg,Hortifruti,6.9
+29,Alface un,Hortifruti,3.5
+30,Batata kg,Hortifruti,5.9
